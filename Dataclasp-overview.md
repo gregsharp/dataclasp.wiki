@@ -10,8 +10,3 @@ Of most immediate immediate importance is to unify the first two of these, so th
 
 It is nice to use a specification language for dataflow as well.  
 
-## Options
-The options comprise 
-* An option may be read-only (input), read-write (in/out), or write-only (output)
-* Options have names and types
-* XXX
