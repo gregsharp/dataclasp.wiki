@@ -4,6 +4,7 @@ The compute module specification is used to unify three related, but usually ind
 * Command line programs
 * Text file scripting
 * C++ class interface
+
 ## Options
 The options comprise 
 * An option may be read-only (input), read-write (in/out), or write-only (output)
