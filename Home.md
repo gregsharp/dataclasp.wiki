@@ -4,4 +4,4 @@ Dataclasp is a specification language for connectable computation units.  Comput
 
 ![](https://github.com/gregsharp/dataclasp/blob/master/doc/figure_1.png)
 
-* [Dataclasp-overview](Overview)
+* [Overview](Dataclasp-overview)
