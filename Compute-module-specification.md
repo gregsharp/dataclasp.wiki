@@ -9,6 +9,7 @@ The name must be unique over all compute modules.
 * name: _string_
 * type: string | string-list | filename | filename-list | float | float-list | int | int-list 
 * [ alias: _string-list_ ]
+* [ default: _value-of-option-type_ ]
 * [ has-argument: yes | no | optional ]
 * [ help: _string_ ]
 * [ required: _boolean_ ]
