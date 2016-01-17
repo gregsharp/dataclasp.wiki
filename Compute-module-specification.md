@@ -1,4 +1,17 @@
-## Options
-The options comprise all of the inputs, outputs, and parameters for the compute module
-* An option may be read-only (input), read-write (in/out), or write-only (output)
-* Options have names and types
+## Schema
+* name: _string_
+* options: _sequence_
+
+## name
+The name must be unique over all compute modules.
+
+## options
+* name: _string_
+* type: string | filename | float | float-list | int | int-list 
+* [ alias: _string_list_ ]
+* [ has-argument: yes | no | optional ]
+* [ help: _string_ ]
+* [ required: _boolean_ ]
+
+## Unresolved questions
+* Can there be more than one type allowed?
