@@ -1,5 +1,6 @@
 ## Schema
 * name: _string_
+* type: compute-module
 * options: _sequence_
 
 ## name
