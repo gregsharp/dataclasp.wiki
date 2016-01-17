@@ -7,7 +7,7 @@ The name must be unique over all compute modules.
 
 ## options
 * name: _string_
-* type: string | filename | float | float-list | int | int-list 
+* type: string | filename | filename-list | float | float-list | int | int-list 
 * [ alias: _string_list_ ]
 * [ has-argument: yes | no | optional ]
 * [ help: _string_ ]
